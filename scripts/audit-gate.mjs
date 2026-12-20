@@ -4,12 +4,7 @@
 // (e.g. --omit=dev). Remove an entry as soon as a fixed version can be used.
 import { spawnSync } from "node:child_process";
 
-const SKIPPED = {
-  // zod < 4.6.6 can run out of memory on a huge array. Fixed only in zod 4;
-  // Circle's SDKs, @x402 and web3 all still require zod 3, so no version of
-  // this app can avoid it until they move.
-  "GHSA-mrhx-c7xc-m3w5": "zod 3 is required by Circle, @x402 and web3; fixed only in zod 4",
-};
+const SKIPPED = {};
 
 const run = spawnSync("npm", ["audit", "--json", ...process.argv.slice(2)], {
   encoding: "utf8",

@@ -23,15 +23,15 @@
     "seed": "tsx scripts/build-seed.ts"
   },
   "dependencies": {
-    "@circle-fin/adapter-viem-v2": "^1.18.0",
-    "@circle-fin/developer-controlled-wallets": "^10.6.0",
-    "@circle-fin/unified-balance-kit": "^1.7.0",
+    "@circle-fin/adapter-viem-v2": "^1.20.7",
+    "@circle-fin/developer-controlled-wallets": "^10.8.2",
+    "@circle-fin/unified-balance-kit": "^1.10.7",
     "@circle-fin/x402-batching": "^3.5.0",
-    "@x402/core": "^2.20.0",
-    "@x402/evm": "^2.20.0",
+    "@x402/core": "^2.34.0",
+    "@x402/evm": "^2.34.0",
     "lucide-react": "^0.577.0",
     "meter402": "^0.1.2",
-    "next": "^16.4.3",
+    "next": "^16.4.5",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "viem": "^2.55.8"
@@ -46,7 +46,17 @@
     "body-parser@>=2": "^2.4.0",
     "cross-spawn": "^7.1.2",
     "ws@<8": "^7.5.16",
-    "ws@>=8": "^8.23.4"
+    "ws@>=8": "^8.23.4",
+    "hono": "^4.13.16",
+    "@hono/node-server": "^2.1.6",
+    "qs": "^6.16.1",
+    "semver": "^7.8.6",
+    "meter402": {
+      "zod": "^4.6.6"
+    },
+    "@solana/web3.js": {
+      "jayson": "^5.1.0"
+    }
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.1",
